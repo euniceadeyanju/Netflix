@@ -5,11 +5,12 @@
     
 }
 .background{
-    background-image:linear-gradient(rgba(0,0,0,0.75),rgba( 0,0,0,0.75)), url() ;
+   background-image: url(background.jpg);
+    /* background-image:url(background.jpg)linear-gradient(rgba(0,0,0,0.75),rgba( 0,0,0,0.75)); */
     height: 700px;
-            background-repeat: no-repeat;
-            background-position: center;
-            background-size: cover;
+    /* background-repeat: no-repeat; */
+    background-position: center;
+    background-size: cover;
 }
 .nav{
     width: 100%;
@@ -178,8 +179,3 @@ margin: 0px 0 0px 50px;
     margin-bottom: 10px;
 }
 
-/* .Quest{
-background-color:linear-gradient(rgba(0,0,0,0.75),rgba( 0,0,0,0.75));
-padding: auto;
-margin: auto;
-} */
