@@ -5,12 +5,11 @@
     
 }
 .background{
-   background-image: url(background.jpg);
-    /* background-image:url(background.jpg)linear-gradient(rgba(0,0,0,0.75),rgba( 0,0,0,0.75)); */
+    background-image:linear-gradient(rgba(0,0,0,0.75),rgba( 0,0,0,0.75)), url(background.jpg) ;
     height: 700px;
-    /* background-repeat: no-repeat; */
-    background-position: center;
-    background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
 }
 .nav{
     width: 100%;
@@ -18,7 +17,7 @@
     padding: 25px 50px;
     justify-content: space-between;
     align-items: center;
-    /* background-color:white; */
+   
 
 }
 .nav img{
@@ -73,7 +72,7 @@ cursor: pointer;
 }
 .email input{
     width: 380px;
-    /* height: 50%; */
+    
     padding: 16px;
     border: 1px solid #5E5E5E;
     background-color: #191516;
@@ -96,23 +95,23 @@ cursor: pointer;
     background-color: #c11119;
 }
 .hr{
+     width: 100%;
+     height: 0;
     border: none;
     color: #BC2561;
     border-radius: 50%;
-    border-top: 3px solid #BC2561;
-    width: 100%;
-    height: 5vh;
-    
-  
+    border-top: 3px solid #BC2561;  
 }
 .scroll{
     background-color: #000;
-    /* width: 100%; */
     display: flex;
-    gap: 20px;
-   overflow-x: scroll;
+    column-gap: 25%;
+   overflow-x: auto;
+   scroll-snap-type: x mandatory;
     padding: 20px;
     margin: 10px 0 0px 50px;
+    scrollbar-width: none; 
+   
 }
 .card{
     min-width: 180px;
@@ -124,7 +123,9 @@ cursor: pointer;
 
 }
 .card img{
-    width: 100%;border-radius: 10px;
+    width: 270px;
+    height: 350px;
+    border-radius: 10px;
     cursor: pointer;
 
 }
@@ -137,7 +138,6 @@ cursor: pointer;
     color: white;
 margin: 0px 0 0px 50px;
 }
-
 .frame{
     background-color: #000;
     color: white;
@@ -146,36 +146,628 @@ margin: 0px 0 0px 50px;
 }
 .frame-div{
     display: flex;
-    justify-content: space-between;
     gap: 1vw;
-    /* grid-template-columns: 1fr 1fr ; */
     width: 90%;
-    
-  
-
 }
-.div{
-    width: 300px;
-    height: 280px;
-    border: none;
-    border-radius: 25px;
-    background: linear-gradient( to right, #1A2144, #1F1221);
-    margin-bottom: 20px;
-    justify-content: space-between;
-
-    
-}
+.div {
+    position: relative;
+    width: 320px;
+    height: 350px;
+    border-radius: 24px;
+    padding: 32px 28px;
+    background: linear-gradient(160deg, #3a3f7a 0%, #2a2350 55%, #1a1330 100%);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
 .div h1{
+    font-size: 20px;
     padding: 15px 0 10px 15px;
 }
 .div p{
     padding:0 0 20px 15px;
 }
 .div img{
-    margin-left: 200px;
-    bottom: 10px;
+    margin-left: 0;
 }
 .frame h1{
     margin-bottom: 10px;
 }
+.accordion-button::after {
+    filter: brightness(0) invert(1);
+}
 
+.accordion-button {
+    min-height: 70px;
+}
+
+.accordion-body {
+    font-size: 18px;
+}
+
+
+
+.netflix-footer {
+  width: 100%;
+  background: #000;
+  color: #737373;
+  margin: 0;
+  padding: 55px 40px;
+  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+.footer-content {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+.contact {
+  display: block;
+  color: #737373;
+  font-size: 16px;
+  margin-bottom: 35px;
+  text-decoration: underline;
+}
+
+.contact:hover {
+  color: #fff;
+}
+
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px 35px;
+  margin-bottom: 30px;
+}
+
+.footer-column a {
+  display: block;
+  color: #737373;
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 18px;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+  color: #fff;
+}
+
+/* Language button */
+.language-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  background: #000;
+  color: #fff;
+
+  border: 1px solid #737373;
+  border-radius: 2px;
+
+  padding: 10px 14px;
+  margin-bottom: 25px;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.language-button:hover {
+  border-color: #fff;
+}
+
+/* Region */
+.region {
+  color: #737373;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* reCAPTCHA */
+.recaptcha-note {
+  max-width: 600px;
+  color: #737373;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+
+
+
+
+@media screen and (max-width: 480px) {
+
+    /* Navigation */
+    .nav {
+        padding: 0.75rem 1rem;
+    }
+
+    .nav img {
+        width: 8rem;
+        height: 2rem;
+        margin-right: 1rem;
+        padding-right: 0.5rem;
+    }
+
+    .nav button {
+        padding: 0.5rem 0.875rem;
+        font-size: 0.875rem;
+    }
+
+    
+    .content {
+        padding: 0 0.75rem;
+        margin-top: 3rem;
+    }
+
+    .content h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .content h3 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .content p {
+        font-size: 0.875rem;
+        margin-bottom: 1rem;
+    }
+
+   
+    .email {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    .email input {
+        width: 100%;
+        max-width: 22rem;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        font-size: 0.9375rem;
+    }
+
+    .email button {
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+    }
+
+    .scroll{
+    
+    display: flex;
+    column-gap: 160px;
+   overflow-x: auto;
+   
+    padding: 20px;
+    margin: 10px 0 0px 0px;
+    scrollbar-width: none; 
+   
+}
+.card{
+    min-width: 180px;
+    
+}
+.card:hover{
+    border-radius: 27px;
+    transform: scale(1.1);
+
+}
+.card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+
+}
+.movie-scroll{
+    background-color: #000;
+
+  
+}
+.movie-scroll h1{
+    color: white;
+margin: 0px 0 0px 0px;
+}
+
+    .frame {
+
+        padding-left: 1rem;
+        gap: 0.5rem;
+    }
+    .frame-div{
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+    }
+
+   
+    .div {
+        width: 23rem;
+        height: 15.5rem;
+        border-radius: 1rem;
+        padding: 1.25rem 1rem;
+    }
+
+    .div h1 {
+        font-size: 1rem;
+        padding: 0.625rem 0 0.5rem 0.625rem;
+    }
+
+    .div p {
+        padding-bottom: 0.875rem;
+    }
+
+   
+    .netflix-footer {
+        padding: 2rem 1rem;
+    }
+
+    .footer-content {
+        max-width: 100%;
+        padding: 0 0.5rem;
+    }
+
+    .contact {
+        font-size: 0.875rem;
+        margin-bottom: 1rem;
+    }
+
+    .footer-links {
+        gap: 0.75rem 1rem;
+        margin-bottom: 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-column a {
+        font-size: 0.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .language-button {
+        gap: 0.5rem;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+        margin-bottom: 1rem;
+        border-radius: 0.25rem;
+    }
+
+    .region {
+        font-size: 0.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .recaptcha-note {
+        max-width: 22rem;
+        font-size: 0.6875rem;
+    }
+
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    
+    .nav {
+        padding: 0.75rem 1rem;
+    }
+
+    .nav img {
+        width: 8rem;
+        height: 2rem;
+        margin-right: 1rem;
+        padding-right: 0.5rem;
+    }
+
+    .nav button {
+        padding: 0.5rem 0.875rem;
+        font-size: 0.875rem;
+    }
+
+    
+    .content {
+        padding: 0 0.75rem;
+        margin-top: 3rem;
+    }
+
+    .content h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .content h3 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .content p {
+        font-size: 0.875rem;
+        margin-bottom: 1rem;
+    }
+
+   
+    .email {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    .email input {
+        width: 100%;
+        max-width: 22rem;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        font-size: 0.9375rem;
+    }
+
+    .email button {
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+    }
+
+    .scroll{
+    
+    display: flex;
+    column-gap: 160px;
+   overflow-x: auto;
+  
+    padding: 20px;
+    margin: 10px 0 0px 0px;
+    scrollbar-width: none; 
+   
+}
+.card{
+    min-width: 180px;
+    
+}
+.card:hover{
+    border-radius: 27px;
+    transform: scale(1.1);
+
+}
+.card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+
+}
+.movie-scroll{
+    background-color: #000;
+
+  
+}
+.movie-scroll h1{
+    color: white;
+margin: 0px 0 0px 0px;
+}
+
+    .frame {
+
+        padding-left: 1rem;
+        gap: 0.5rem;
+    }
+    .frame-div{
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+    }
+
+  
+    .div {
+        width: 110%;
+        height: 13.5rem;
+        border-radius: 1rem;
+        padding: 1rem 1rem;
+    }
+
+    .div h1 {
+        font-size: 1rem;
+        padding: 0.625rem 0 0.5rem 0.625rem;
+    }
+
+    .div p {
+        padding-bottom: 0.34rem;
+    }
+    .div img{
+        margin-left: 0%;
+    }
+
+  
+    .netflix-footer {
+        padding: 2rem 1rem;
+    }
+
+    .footer-content {
+        max-width: 100%;
+        padding: 0 0.5rem;
+    }
+
+    .contact {
+        font-size: 0.875rem;
+        margin-bottom: 1rem;
+    }
+
+    .footer-links {
+        gap: 0.75rem 1rem;
+        margin-bottom: 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-column a {
+        font-size: 0.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .language-button {
+        gap: 0.5rem;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+        margin-bottom: 1rem;
+        border-radius: 0.25rem;
+    }
+
+    .region {
+        font-size: 0.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .recaptcha-note {
+        max-width: 22rem;
+        font-size: 0.6875rem;
+    }
+
+
+}
+
+@media (min-width: 769px) and (max-width: 1279px) {
+
+    
+    .nav {
+        padding: 1.25rem 2.5rem;
+    }
+
+    .nav img {
+        width: 11rem;
+        height: 2.75rem;
+        margin-right: 4rem;
+        padding-right: 2rem;
+    }
+
+    .nav button {
+        padding: 0.6rem 1.125rem;
+        font-size: 1rem;
+    }
+
+   
+    .content {
+        padding: 0 1.25rem;
+        margin-top: 5rem;
+    }
+
+    .content h1 {
+        font-size: 2.25rem;
+        margin-bottom: 1rem;
+    }
+
+    .content h3 {
+        font-size: 1.375rem;
+        margin-bottom: 1rem;
+    }
+
+    .content p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    
+    .email input {
+        width: 22rem;
+        padding: 1rem;
+        font-size: 1rem;
+    }
+
+    .email button {
+        padding: 1rem 1.5rem;
+        font-size: 1.125rem;
+    }
+
+   
+    .scroll {
+        display: flex;
+    column-gap: 45%;
+   overflow-x: auto;
+  
+    padding: 20px;
+    margin: 10px 0 0px 0px;
+    scrollbar-width: none; 
+    }
+
+    .card {
+        min-width: 11rem;
+    }
+
+    .frame {
+
+        padding-left: 1rem;
+        gap: 0.5rem;
+    }
+    .frame-div{
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+    }
+
+   
+    .div {
+        width: 110%;
+        height: 13.5rem;
+        border-radius: 1rem;
+        padding: 1rem 1rem;
+    }
+
+    .div h1 {
+        font-size: 1rem;
+        padding: 0.625rem 0 0.5rem 0.625rem;
+    }
+
+    .div p {
+        padding-bottom: 0.34rem;
+    }
+    .div img{
+        margin-left: 0%;
+    }
+   
+    .netflix-footer {
+        padding: 3rem 2rem;
+    }
+
+    .footer-content {
+        max-width: 56rem;
+    }
+
+    .contact {
+        font-size: 1rem;
+        margin-bottom: 1.75rem;
+    }
+
+    .footer-links {
+        gap: 1.25rem 1.75rem;
+        margin-bottom: 1.5rem;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .footer-column a {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .language-button {
+        padding: 0.6rem 0.9rem;
+        font-size: 0.9rem;
+        margin-bottom: 1.4rem;
+    }
+
+    .region {
+        font-size: 0.9rem;
+        margin-bottom: 1.1rem;
+    }
+
+    .recaptcha-note {
+        max-width: 34rem;
+        font-size: 0.75rem;
+    }
+
+}
